@@ -16,4 +16,4 @@ Digital Bank is a sample digital online banking application that was created for
 * Dashboard Reporting
 
 **Banking User Dashboard View**
-![](images/dashboard.png)
+![](https://github.com/asburymr/Digital-Bank/blob/master/images/dashboard.png)
