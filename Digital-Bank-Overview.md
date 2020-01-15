@@ -1,4 +1,4 @@
-Digital Bank is a sample digital online banking application that was created for exploratory purposes. The application provides sample banking functionality such as the following:
+Digital Bank is a sample digital online banking application that was created for exploratory purposes. The application provides sample online banking functionality such as the following:
 
 * Registering a new banking user
 * Authenticating a banking user
